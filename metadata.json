@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Inventori AI & Telegram Integration Hub",
+  "description": "Sistem inventori cerdas dengan integrasi Telegram Bot, n8n, AI, dan database Supabase. Fitur instan sinkronisasi, automasi n8n blueprint, dan simulator AI Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
